@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-ssr
+.vite
+*.local
+docs/
+
+.DS_Store
